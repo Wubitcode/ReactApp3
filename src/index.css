@@ -1,0 +1,261 @@
+/* ================================
+   🌈 APP BACKGROUND
+================================ */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+/* ================================
+   🧭 NAVBAR
+================================ */
+.navbar {
+  width: 100%;
+  padding: 15px 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+
+/* ================================
+   📦 MAIN CARD
+================================ */
+.card {
+  width: 420px;
+  max-width: 90%;
+  background: white;
+
+  padding: 25px;
+  margin-top: 20px;
+
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+/* ================================
+   🏷️ TITLE
+================================ */
+.title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+
+/* ================================
+   📊 DASHBOARD
+================================ */
+.dashboard {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 10px;
+
+  background: #f4f6f8;
+  border-radius: 10px;
+  text-align: center;
+}
+
+
+/* ================================
+   ➕ FORM
+================================ */
+.add-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+
+/* ================================
+   ✍️ INPUT
+================================ */
+input {
+  width: 100%;
+  padding: 10px;
+
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  margin-bottom: 10px;
+}
+
+
+/* ================================
+   ➕ ADD BUTTON
+================================ */
+.add-btn {
+  width: 100%;
+  padding: 10px;
+
+  background: #52c41a;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #3aa90f;
+  transform: scale(1.02);
+}
+
+.add-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+
+/* ================================
+   📋 TASK ITEM
+================================ */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px;
+  margin-top: 8px;
+
+  border: 1px solid #eee;
+  border-radius: 10px;
+
+  background: #fafafa;
+  transition: 0.2s;
+}
+
+.task-item:hover {
+  transform: scale(1.02);
+}
+
+
+/* ================================
+   ✔ COMPLETED TASK
+================================ */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+  color: #888;
+}
+
+
+/* ================================
+   🔘 BUTTON GROUP
+================================ */
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+
+/* ================================
+   🔘 BUTTON BASE
+================================ */
+.task-buttons button {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* ✏️ EDIT */
+.task-buttons button:first-child {
+  background: #1890ff;
+}
+
+/* 🗑 DELETE */
+.task-buttons button:last-child {
+  background: #ff4d4f;
+}
+
+
+/* ================================
+   📊 STATS (fallback if used)
+================================ */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+
+/* ================================
+   🧾 FOOTER
+================================ */
+.footer {
+  margin-top: 20px;
+  text-align: center;
+  color: white;
+  font-size: 12px;
+}
+
+
+/* ================================
+   📱 MOBILE RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+
+  .card {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .task-buttons {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+}
+
+
+/* ================================
+   📱 TABLET RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+  .card {
+    width: 90%;
+  }
+}
