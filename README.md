@@ -1,46 +1,44 @@
-# React + TypeScript + Vite
+📝 React Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, real-time task management system built with React, TypeScript, and Firebase. This application features a modular architecture, custom state management hooks, and a responsive interface designed for efficient productivity tracking.
 
-Currently, two official plugins are available:
+🚀 Key Features
 
-# 📝 React Task Manager (with Firebase)
+Real-time Synchronization: Leverages Firebase Firestore for instant data persistence across sessions.
 
-A modern React task management application powered by Firebase. This app allows users to create, edit, delete, and manage tasks efficiently with real-time updates and a clean, responsive UI.
+Dynamic Dashboard: Integrated statistics panel to track task completion rates and productivity metrics.
 
----
+Full CRUD Operations: Seamlessly create, edit, delete, and toggle task statuses.
 
-## 🚀 Features
+Custom Hook Logic: Centralized business logic using useTasks for clean, reusable state management.
 
-- ➕ Add new tasks
-- ✏️ Edit existing tasks
-- ❌ Delete tasks
-- ✔️ Mark tasks as completed / toggle status
-- 📊 Dashboard with task statistics
-- 🔥 Firebase integration for real-time data storage
-- 🧩 Modular component-based architecture
-- 🎯 Custom React hook for task management logic
+Responsive UI: Optimized for both desktop and mobile environments with a modern, high-contrast aesthetic.
 
----
+🛠️ Tech Stack
 
-## 🛠️ Tech Stack
+Frontend: React 18 (TypeScript)
 
-- React (with Hooks)
-- JavaScript (or TypeScript if applicable)
-- Firebase (Firestore / Realtime Database)
-- CSS (or Tailwind if used)
+Build Tool: Vite (Hot Module Replacement enabled)
 
----
+Backend-as-a-Service: Firebase (Cloud Firestore)
 
-## 📁 Project Structure
+Styling: CSS3 / Modern Flexbox & Grid
+
+Linting: ESLint with TypeScript-specific rules
+
+📁 Project Structure
+
+Plaintext
+
 src/
-├── components/
-│ ├── Navbar.jsx
-│ ├── Footer.jsx
-│ ├── Dashboard.jsx
-│ ├── TaskList.jsx
-│ └── AddTaskForm.jsx
-├── hooks/
-│ └── useTasks.js
-├── App.jsx
-└── index.js
+├── components/          # Functional UI components
+│   ├── Navbar.tsx       # Navigation & Brand identity
+│   ├── Footer.tsx       # Application metadata
+│   ├── Dashboard.tsx    # Task statistics & metrics logic
+│   ├── TaskList.tsx     # Mapping and rendering task items
+│   └── AddTaskForm.tsx  # Input handling and validation
+├── hooks/               # Custom Logic
+│   └── useTasks.tsx     # Firebase interaction & State management
+├── App.tsx              # Main application entry
+├── App.css              # Global layout styles
+└── index.css            # Root-level styles & variables
