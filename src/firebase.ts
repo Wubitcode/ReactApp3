@@ -1,31 +1,19 @@
-// Firebase core initialization functions
-import { initializeApp, getApps } from "firebase/app";
-
-// Firestore database service
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
-/* ================================
-   🔐 FIREBASE CONFIGURATION
-================================ */
 const firebaseConfig = {
-  apiKey: "AIzaSyB74WmqNbrkOSEIz7gQobQ-5keZ-yu2vdY",
-  authDomain: "reactapp3-8dd24.firebaseapp.com",
-  projectId: "reactapp3-8dd24",
-  storageBucket: "reactapp3-8dd24.firebasestorage.app",
-  messagingSenderId: "486693311048",
-  appId: "1:486693311048:web:b8d7672768ac0026d9be7d"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
-/* ================================
-   🚀 FIREBASE APP INITIALIZATION
-   - Prevents multiple initialization errors
-   - Reuses existing app instance if already created
-================================ */
-const app = !getApps().length
-  ? initializeApp(firebaseConfig)
-  : getApps()[0];
+const app = initializeApp(firebaseConfig);
 
-/* ================================
-   🗄️ FIRESTORE DATABASE EXPORT
-================================ */
+export const auth = getAuth(app);
 export const db = getFirestore(app);
+
+export default app;
